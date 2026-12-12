@@ -1,0 +1,231 @@
+# Sources
+
+752 relevant videos opened (about 52 more turned out to be off-topic and were dropped). 638 transcripts, 1,591,331 words. Coverage, honestly:
+25 read in full, 14 key sections read, 60 key points extracted, 539 machine-searched, best passages only, 114 without captions.
+Transcripts: `~/GameClothing/research/metahuman-clothing/transcripts/<video id>.txt`. A "searched" video is not evidence for a claim by itself.
+
+Official: Epic MetaHuman clothing docs (`epic-docs/`), Epic cloth tutorials (`epic-tutorials/`), UE 5.9 release notes, Epic forum staff answers, SideFX 22.0 docs, Blender manual.
+
+## read in full (25)
+- 2026-12-10 [Unreal Engine 5.9 Feature Highlights](https://youtu.be/x2YWe9HJlOw) — Unreal Engine
+- 2026-12-05 [The Revenant Part 2: Creating an Undead Enemy with MetaHuman & Chaos Cloth in UE5](https://youtu.be/5En8LttlxoU) — Sameek Kundu
+- 2026-12-02 [MetaHumans×Marvelous Designer：ベストプラクティス｜Unreal Fest Tokyo 2026](https://youtu.be/DHUvqWSPALY) — Unreal Engine JP
+- 2026-11-11 [I Upgraded My Plugin to Unreal Engine 5.9 with Claude](https://youtu.be/ygE3xUJWhec) — UNREAL REAL TIME SHORT FILM
+- 2026-10-14 [MetaHuman Clothing / Chaos Cloth Physics & Collision (UE 5.8)](https://youtu.be/lI2PSfwgpVw) — Pixel Prof
+- 2026-10-13 [MetaHuman Clothing → Unreal Engine / Chaos Cloth Setup + Skin Weights](https://youtu.be/4R4qVYTK5ic) — Pixel Prof
+- 2026-08-10 [Clothes in Blender? Yes in 5 minutes! (Tripo3D Workflow)](https://youtu.be/A-eEG27YxSY) — osasart
+- 2026-07-22 [Easy Clothing with AI for Any Character — Best Workflow](https://youtu.be/gSHON893CCI) — Stefan 3D AI
+- 2026-06-24 [MetaHuman Parametric Clothing in UE 5.8 / CLO3D to Unreal Workflow](https://youtu.be/05RglWkcslA) — aschno - unreal fashion
+- 2026-06-09 [Fix Cloth clipping for  MetaHuman / Unreal Engine x Marvelous Designer Tutorial](https://youtu.be/8qLdRkQvOoQ) — Superconceptng
+- 2026-05-18 [How to Add Custom Outfits, Fix Skin Weights & Intersections for MetaHumans in Unreal Engin](https://youtu.be/UWxB_pcmEyI) — Atira Studio
+- 2026-05-03 [I Let Claude Rig a UE5 Character + Clothes — One Prompt, No Painting](https://youtu.be/CXN8jJjnQIA) — Agent Disco
+- 2026-03-06 [AI Generated Clothes for MetaHumans / MetaTailor + Chaos Cloth Workflow in Unreal Engine](https://youtu.be/8QpsSOQEBH0) — Sameek Kundu
+- 2025-12-11 [👤 Metahumans in UE 5.6+: How to Properly Use Clothing Assets](https://youtu.be/16q1IEw_46U) — Andrew Vish
+- 2025-12-08 [Chaos Cloth for AAA Games / Unreal Fest Orlando 2025](https://youtu.be/9lRq_a53JKI) — NobleGames
+- 2025-12-07 [How to Make Custom Metahuman Clothes in  Unreal Engine 5 & Blender (No Marvelous Designer ](https://youtu.be/y8228NM-GHs) — jimmyXR
+- 2025-10-29 [Create MetaHuman Clothes from ANY 3D Model / Unreal Engine 5.6 (No extra plugins or softwa](https://youtu.be/-lK4hKoL9vU) — Olar Krjukov
+- 2025-09-16 [Photo to MetaHuman Clothing "AI" Workflow](https://youtu.be/ku6dpqoMjUg) — Cinematography Database
+- 2025-09-13 [How to improve skinning on Outfit Assets for Metahumans in Unreal 5.6+](https://youtu.be/VSr34CgS_7c) — py px
+- 2025-08-20 [How to Dress MetaHumans in Unreal 5.6 / Full Parametric Clothing Workflow](https://youtu.be/mxzdxxh5p_M) — GENERA LABS
+- 2025-07-01 [The Easiest Method to Add Any Clothing to Any Metahuman (UE 5.6)](https://youtu.be/6weoDAwmdjs) — Unreal Made Easy
+- 2025-06-17 [Cloth Physics for Metahumans in Unreal Engine 5.6](https://youtu.be/y1NgImA4w60) — Nova Effectus
+- 2024-08-16 [Create Custom 3D Outfits for Your MetaHuman (from AI Design in Midjourney to Unreal Engine](https://youtu.be/YCr2PTkIsTE) — Mimi Bytes
+- 2024-04-01 [Houdini Tutorial - Stabilize A Chaotic Vellum Cloth](https://youtu.be/yPidF_dlyCI) — Palmwine Studio
+- 2022-03-12 [How I fix Unreal Cloth from going crazy... Simulate in Houdini!](https://youtu.be/r6ZmjsqvQKg) — Joe Raasch
+
+## key sections read (14)
+- 2026-12-08 [I Let AI Build My Stylized MetaHuman in Unreal Engine 5.8 (Claude + MCP)](https://youtu.be/BoXcz2LRg1k) — Sirius Animation Studios
+- 2026-11-17 [I Fixed MetaHuman Clothing — Full Outfit Creator Tutorial](https://youtu.be/tIKGnzelZZw) — Andrew Vish
+- 2026-09-07 [This AI Workflow Builds a Complete MetaHuman with Hair and Clothing](https://youtu.be/UPJEOrrnsqk) — Sameek Kundu
+- 2026-07-24 [MetaHumans x Clo: Workflows and Best Practices / Unreal Fest Chicago 2026](https://youtu.be/A9CtqkjEa94) — Unreal Engine
+- 2026-07-17 [I Tested AI Generated Meshes for MetaHuman in Unreal Engine 5.8 / Neural4D Tutorial](https://youtu.be/3KD-w5VFdJU) — aschno - unreal fashion
+- 2026-07-16 [How to Use Claude Code & MCP to Automate MetaHuman Clothing in UE 5.8](https://youtu.be/LzHnL1Q8EJg) — Second Chance Game
+- 2026-03-22 [Metahuman Custom Clothing Tutorial / Blender, Substance Painter & Unreal Engine 5.7](https://youtu.be/9cG2Wdb0GOU) — Pointlessimon
+- 2026-03-19 [Fast and Easy Outfits For Metahumans / AI Workflow](https://youtu.be/IaR6QGW0RvA) — Maris Freimanis
+- 2025-11-25 [How to Use Metahuman Outfits](https://youtu.be/QkzMpEZLRes) — Quantum Assets
+- 2025-10-13 [Tips and Tricks for Cloth Dynamics / Unreal Fest Bali 2025](https://youtu.be/wq0lY7vhF5w) — Unreal Engine
+- 2025-06-08 [Custom Clothes for Metahuman 2.0 // UE5.6 // A to Z Tutorial](https://youtu.be/6I_Noa6b1Wc) — Nils Gallist
+- 2025-03-21 [Optimized MetaHumans and Cloth Workflows in Talisman / Unreal Fest Gold Coast 2024](https://youtu.be/40MjWMbhPrM) — Unreal Engine
+- 2021-08-02 [Cloth Simulation to UE5 // Houdini tutorial](https://youtu.be/KCkY86O52NE) — Simon Houdini
+- 2019-08-06 [Vellum Cloth / Jeff Lait / H17 Masterclass](https://youtu.be/4nC-L19400I) — Houdini
+
+## key points extracted (60)
+- 2026-11-25 [Generate Clothes with AI Mesh / Character Creator 5 Tutorial](https://youtu.be/MQJRwCmBR2I) — Reallusion
+- 2026-11-20 [Image to 3D Model with Tripo AI → Rigged MetaHuman in Unreal Engine 5 (8K Tattoos)](https://youtu.be/2vMXjGYp5PI) — Elvis Morelli (Digital Visual Art)
+- 2026-11-18 [The Fastest Way to Fit Clothes to MetaHuman in Blender](https://youtu.be/13a7OQhPeJo) — Jagdish Chauhan
+- 2026-11-18 [How to Fix MetaHuman Clothing Clipping in Unreal Engine 5.6+ 5.8 / Body Mask Vertex Paint ](https://youtu.be/mY1NGFtl2WI) — aschno - unreal fashion
+- 2026-11-08 [MetaHuman Resizable Clothing Tutorial / Fix Cloth Dataflow, Weight Painting & LOD Issues](https://youtu.be/zfbylTI5p00) — Polycorn Studio
+- 2026-10-28 [Garment Tool 2.0 Tutorial / MetaHuman Clothing, Layer Studio & Wardrobe in UE 5.8](https://youtu.be/f2yxIiwCW4Y) — UNREAL REAL TIME SHORT FILM
+- 2026-10-27 [How to Switch MetaHuman Outfits in UE5.8 / Mutable + Chaos Clothing](https://youtu.be/vdlJi_MePTE) — Dev-initely Mario
+- 2026-10-26 [How to Add Custom Clothes to MetaHumans in UE5.8 / Mutable Tutorial](https://youtu.be/WkGYYoTW3-Y) — Dev-initely Mario
+- 2026-10-23 [Breaking Chaos Cloth Seams? Fix Them with Blender! (UE 5.8)](https://youtu.be/sv1i0bKO84c) — Pixel Prof
+- 2026-09-28 [Easily Fix MetaHuman Clothing Clipping FAST in Unreal Engine 5.8](https://youtu.be/ys9Y6QfEsVw) — Pixel Prof
+- 2026-09-21 [How I Bring CLO 3D Garments Into Unreal Engine & Dress MetaHumans](https://youtu.be/Iemz8efP-QY) — Timmydcreator
+- 2026-09-21 [MetaHuman Clothing for FREE! Z-Weave + Unreal Engine 5.8 Tutorial](https://youtu.be/-z_is4Ys4CQ) — Pixel Prof
+- 2026-09-08 [Unreal Engine 5.8's NEW Cloth Physics System / Advanced Chaos Cloth Dataflow Tutorial](https://youtu.be/Heri6NhiiXA) — Pixelart Animation
+- 2026-09-03 [My Custom MetaHuman Workflow in Unreal Engine](https://youtu.be/U0mT-GHxGBA) — Mr. Nunez
+- 2026-07-13 [Complete AI Character Pipeline in Unreal Engine 5.8 / Hi3D, MetaHuman & AI Agents](https://youtu.be/MRAk8wgPRCc) — Sameek Kundu
+- 2026-07-10 [How to Add High Heels to MetaHumans / CLO3D to Unreal Engine 5.8](https://youtu.be/ESTEEdZH5WM) — aschno - unreal fashion
+- 2026-07-08 [Unreal Engine 5.8's NEW Cloth Physics System / Chaos Cloth Dataflow Tutorial](https://youtu.be/6XDPQX-i0AQ) — Pixelart Animation
+- 2026-06-13 [How to Fix MetaHuman Chaos Clothes Deformation Issues in UE5](https://youtu.be/5jeXYPgUk1o) — Six Minds Studio
+- 2026-05-24 [From AI Image to 3D Character with PHYSICS — Full UE5 Workflow (Cloth + Bones)](https://youtu.be/NRl0_DjVBp4) — Stefan 3D AI
+- 2026-03-15 [add custom clothing to UE5.7 Metahuman using Metablriger tutorial](https://youtu.be/OOoCO0mDQl8) — vector wang
+- 2026-01-30 [Real-Time MetaHuman Clothing with UDIMs / Marvelous Designer → Substance Painter → Unreal ](https://youtu.be/1HIL1mN7uz4) — Basement Co.
+- 2026-01-26 [Clothing a MetaHuman using ANY mesh, Unreal 5.7 and Free version of MetaTailor Step by Ste](https://youtu.be/j2pK1zWfqmY) — Killing Moon Rising
+- 2026-01-08 [Симуляция одежды в Unreal Engine 5.7 / Chaos Cloth + Body Mask](https://youtu.be/WJ1ISEyU4LE) — 3dmodeling and AI
+- 2026-01-06 [UE5.7 Chaos Clothes setup with bodymesh collider (Kinematic) / part 01](https://youtu.be/pJiMh8pAo8w) — Cascadeur 'n' more
+- 2025-12-31 [UE5.7 + Marvelous Designer: Make and Package Parametric MetaHuman Outfits for FAB Part 1](https://youtu.be/WZ_DQGCGAQU) — RENDER2REEL
+- 2025-12-11 [Mesh Morpher Graph and @MeshyAI - Quickly implement AI Generated clothing in your UE proje](https://youtu.be/7PFr-zBII4M) — Pug Life Studio
+- 2025-12-07 [How to Fully Setup MetaHumans in Houdini with Ragdoll and Custom Clothes!!](https://youtu.be/Ji4gMXbMSjE) — Loonyvfx
+- 2025-11-08 [Make Roblox 3D Cloth With AI (Get Robux!)](https://youtu.be/t-V5ZiaT9gU) — Stefan 3D AI
+- 2025-10-30 [MetaHuman Formal Suit Package Overview and Setup in Unreal Engine 5.6 / Jels Studio](https://youtu.be/Pr8sp7P_bSo) — Jels Studio
+- 2025-09-08 [AI to MetaHuman / Gemini, Tripo AI & Unreal Engine 5.6 / Metahuman Tutorial AI](https://youtu.be/fLJ7LcfDtnQ) — Dharanidhar
+- 2025-08-25 [Unreal Engine 5.6: The Secret to Realistic Metahuman Clothing](https://youtu.be/Fc-6noOwmqs) — Joey Lombardi 
+- 2025-08-24 [How I Used Chaos Cloth](https://youtu.be/hmjDaduCVy4) — Pandas Feed
+- 2025-08-21 [Unreal Engine 5.6 - How To Bake Chaos Cloth Physics In Sequencer - Tutorial](https://youtu.be/B3qLmuWa7i4) — Unreal - X - Tutorials
+- 2025-08-11 [How to Easily Dress MetaHuman with METATAILOR BRIDGE For Unreal Engine 5.6 using DAZ Cloth](https://youtu.be/F02o-02AjJQ) — Solomon Jagwe
+- 2025-08-08 [METAHUMAN ARMOUR CUSTOMIZATION: Adding HARD ARMOR & Managing Weight Paint & Deformation in](https://youtu.be/7kbft7q8Sys) — TimelessVisuals
+- 2025-08-01 [Unreal Engine 5.6 - Custom Cloth Update - Fixing Issues - Tutorial](https://youtu.be/Eo4bQ23m-mg) — Unreal - X - Tutorials
+- 2025-07-25 [How to Handle Modular Complex Armor Physics For Characters in Blender and Unreal](https://youtu.be/gw9d-eGMlUI) — Csaba Kiss
+- 2025-07-11 [How to use MetaHuman Outfits from Fab in Unreal Engine](https://youtu.be/rrfq2YIvkzI) — Cinematography Database
+- 2025-06-28 [Unreal Engine 5.6 - Metahuman Cloth Clipping Fix. +FREE TOOL - Tutorial](https://youtu.be/jo2ppdJ0Jao) — Unreal - X - Tutorials
+- 2025-06-27 [Quick Fix Armpits in Metahuman Clothing in Unreal Engine 5.6](https://youtu.be/CFVduYFzfGI) — Nova Effectus
+- 2025-06-24 [Unreal Engine 5.6 - Custom Resizable Metahuman Cloth - Tutorial Part 1/2](https://youtu.be/o3AMBRxeJFE) — Unreal - X - Tutorials
+- 2025-06-23 [NEW Unreal Engine 5.6 RESIZABLE Metahuman Clothing With EASE!](https://youtu.be/7xK62iZbNds) — Deli Productions
+- 2025-06-20 [Create Parametric Clothes for Metahumans in 5.6](https://youtu.be/InknBH1e_i0) — Joey Lombardi 
+- 2025-06-14 [Unreal Engine 5 MetaHuman Resizable Outfits (Part 2) - Fix Clipping issue ( Unreal Engine ](https://youtu.be/wr37tAR09YM) — IamSH1VA
+- 2025-06-13 [Optimizing Metahuman Wardrobes In Unreal Engine 5.6](https://youtu.be/SgG-RqyN-0A) — Nova Effectus
+- 2025-06-12 [👕 One-Size-Fits-All Sizable Clothing for ANY Metahuman - Unreal Engine 5.6 – Full Guide in](https://youtu.be/424cPWFoj1M) — Blaque Addonnis Games
+- 2025-06-10 [Create Metahuman Clothes In Unreal Engine 5.6](https://youtu.be/l6adjxlPRfo) — Nova Effectus
+- 2025-06-09 [Unreal Engine 5 Metahuman Parametric Outfits Tutorial / Metahuman Resizable Clothes ( Supe](https://youtu.be/xKGi-yXDdEw) — IamSH1VA
+- 2025-06-04 [Introduction to Unreal Engine Chaos Cloth Lab - Unreal Fest Orlando 2025](https://youtu.be/R6kbvElYrKw) — Camille M.
+- 2025-05-20 [How to Render Chaos Cloth Simulations with Motion Blur [The RIGHT Way]](https://youtu.be/f4izPHpbfZI) — Boundless Entertainment
+- 2024-12-31 [Real-Time vs Traditional cloth : Unreal Engine vs Houdini Battle](https://youtu.be/uUEFlrbWeRA) — Diyz3n
+- 2024-09-21 [Effortlessly Simulate ANY 3D CLOTHES & GARMENTS in UE5.5 with Cloth Assets and Kinetic Col](https://youtu.be/QW7LEY5JA88) — tiedtke.
+- 2024-04-29 [BEST Clothing System In Unreal Engine 5.4 (Chaos Cloth Asset)](https://youtu.be/WT1IyWEfdM0) — MR3D-Dev Tutorials
+- 2024-04-25 [언리얼5 메타휴먼에 마블러스 옷을 입혀 시뮬레이션 하는 방법 Unreal Custom Cloth Simulation](https://youtu.be/eXBSmEMIrsM) — 슈의3D노트
+- 2023-09-11 [Unreal Engine cloth proxy simulation](https://youtu.be/vA2wCmY8QC8) — ArtemShumilov
+- 2023-04-30 [Vellum Cloth Simulation Houdini to Unreal Engine 5 / Part 1](https://youtu.be/xC0OkRedJW8) — Nicolas Drum
+- 2022-10-31 [The Gritty Reality of Real-Time Cloth and Rigid-Body Character Physics / Unreal Fest 2022](https://youtu.be/4NkNBImONJU) — Unreal Engine
+- 2022-10-24 [Making A Game in UE5 14: Clothes With Physics for our Character!](https://youtu.be/40eUAAFW8vc) — Quinn Anthony
+- 2022-05-28 [Cloth Simplified Simulation Mesh Pipeline in Unreal Engine 5 Tutorial!](https://youtu.be/cdwBBs3VO0c) — Matt Lakeᵀᴬ
+- 2020-04-24 [Houdini: Vellum Cloth Simulation and export to Unreal](https://youtu.be/FlXKj61j4Vs) — Kolton Eichers
+
+## no captions (114)
+- 2026-12-04 [AI to MetaHuman in Unreal Engine 5.9 / Free 13-Lesson Urdu Course](https://youtu.be/dkFqMtraSNI) — zinteractive
+- 2026-11-28 [AI to Unreal Engine 5 & MetaHuman / Complete 3D Character Workflow – FREE Course Teaser](https://youtu.be/NUi4Yjpo7CE) — zinteractive
+- 2026-11-23 [AI to MetaHuman in Unreal Engine 5.8 / Free Character Creation Course Trailer](https://youtu.be/FG_yu4eqFdI) — zinteractive
+- 2026-11-18 [Image to 3D model: ornate skull armor made with Meshy AI from one image](https://youtu.be/PaQ9F8inm3o) — Roamden - Coupon Codes
+- 2026-11-18 [This Tool Fits Any 3D Outfit to Any Body in Seconds](https://youtu.be/MmQNrI1bwmo) — METATAILOR
+- 2026-11-15 [Outfit Creator — fit any MetaHuman clothing in one click](https://youtu.be/3itYKQhXwqc) — Andrew Vish
+- 2026-11-11 [Unreal Engine 5.9: AI Agents, Unreal MCP, Canvas & WebGPU](https://youtu.be/r_Un8eTLLUc) — ABV / AI, Technology & Creativity
+- 2026-11-08 [Hoodie Model For Metahuman 23 - MHPKG](https://youtu.be/11yxpbiklZw) — Clothes Market
+- 2026-11-08 [Top Model For Metahuman 22 - MHPKG](https://youtu.be/HcDFVWUgUWc) — Clothes Market
+- 2026-11-05 [MetaWrap: Turn Any AI-Generated 3D Character Into a MetaHuman / Blender + Unreal Engine 5](https://youtu.be/-MHxEB4KJrM) — ABV / AI, Technology & Creativity
+- 2026-11-05 [Unreal MCP x Claude Code Recreated The Tesla Roadster Event with A MetaHuman in Unreal Eng](https://youtu.be/SPfP6g_9_uw) — virtucci
+- 2026-11-04 [Sport Outfit For Metahuman 5 - MHPKG](https://youtu.be/2xu7HviTx4w) — Clothes Market
+- 2026-11-04 [T-shirt Model For Metahuman 18 - MHPKG](https://youtu.be/3AIcGnXSvpw) — Clothes Market
+- 2026-11-04 [Sneakers For Metahuman 16 - MHPKG](https://youtu.be/2m1PZP8_LCM) — Clothes Market
+- 2026-11-04 [Hoodie Model For Metahuman 19 - MHPKG](https://youtu.be/RIw7ndn7NCs) — Clothes Market
+- 2026-11-04 [Trousers Model For Metahuman 17 - MHPKG](https://youtu.be/BFKeNM4KwiE) — Clothes Market
+- 2026-11-04 [Sneakers For Metahuman 16 - MHPKG](https://youtu.be/HmR8jcnSd_c) — Clothes Market
+- 2026-11-02 [Cap MHPKG for MetaHuman Creator 12](https://youtu.be/fZlremPUo7U) — Clothes Market
+- 2026-11-01 [Tripo AI Can Now Rig & Animate 3D Characters From Text / Blender, Unreal & Unity](https://youtu.be/yHcec4hrNQQ) — ABV / AI, Technology & Creativity
+- 2026-10-27 [Garment Tool 2.0 for MetaHuman / Fit, Layer & Wardrobe in Unreal Engine 5.8](https://youtu.be/rb_SG2wlYqE) — UNREAL REAL TIME SHORT FILM
+- 2026-10-24 [3Stockings Model For Metahuman 13 - MHPKG](https://youtu.be/ot1HRnKTiTY) — Clothes Market
+- 2026-10-24 [Evening Outfit For Metahuman 4 - MHPKG](https://youtu.be/snv_m0cUxvw) — Clothes Market
+- 2026-10-24 [Gloves Model For Metahuman 15 - MHPKG](https://youtu.be/xnxNDaUG22E) — Clothes Market
+- 2026-10-24 [Dress Model For Metahuman 14 - MHPKG](https://youtu.be/w8YxleTW6PQ) — Clothes Market
+- 2026-10-10 [From a single image to an animated 3D character with Tripo](https://youtu.be/7w36ZKhiliI) — Tripo AI
+- 2026-10-04 [Turn Any AI-Generated Head into a MetaHuman (Blender → Unreal)](https://youtu.be/jlHmvjxyhCs) — Elvis Morelli (Digital Visual Art)
+- 2026-09-30 [Auto Drape - Drape Cloth Over Anything in Unreal Engine 5 / Showcase](https://youtu.be/OmkeF_x7xJA) — arc22films
+- 2026-09-13 [AlphaHuman Studio — MetaHuman in Blender: rig, dress, animate #blender #metahuman #addon](https://youtu.be/Y8krWB3Svrg) — Alpha Studio
+- 2026-09-12 [Convert Static Mesh Clothing to MetaHuman / Garment Tool for Unreal Engine 5.8](https://youtu.be/1bV-1v9nZIU) — UNREAL REAL TIME SHORT FILM
+- 2026-09-11 [Leather Skirt - Recolorable Parametric Mini Skirt for Metahuman MH UE5 MHPKG](https://youtu.be/mXna2DknGoM) — Niset
+- 2026-08-26 [Quick guide: How to active cloth physic in Chaos Cloth Dataflow](https://youtu.be/DcQuTuynMfQ) — Quang Phan
+- 2026-08-21 [Metahuman Outfit Skin Weight Repair](https://youtu.be/zaBRLH3KfzE) — Panthera Studio
+- 2026-08-21 [Tripo × @METATAILOR  / From first idea to fully wearable assets](https://youtu.be/UHUoiZk21PE) — Tripo AI
+- 2026-08-19 [Medieval Pants 01 – Recolorable Parametric Trousers for Metahuman MH UE5 MHPKG](https://youtu.be/NBwDc7bk594) — Niset
+- 2026-08-18 [Unreal MCP Animation by Claude Code (Took 476.7k Tokens) with MetaHuman in Unreal Engine 5](https://youtu.be/N94b4qPHDSs) — virtucci
+- 2026-08-03 [Introducing METATAILOR x Tripo AI / Generate Once, Wear Anywhere](https://youtu.be/tFS5cghqChg) — METATAILOR
+- 2026-07-26 [Unreal Engine 5.8 Chaos Flesh & ML Deformer Test](https://youtu.be/TxwhOsLnED4) — JunaStudy
+- 2026-07-21 [Tripo AI × @METATAILOR  / Your Tripo-generated clothes can now actually be worn](https://youtu.be/PrEZVtLZbwc) — Tripo AI
+- 2026-07-05 [Unreal Engine to Marvelous Designer: MetaHuman Clothing Workflow(Step-by-Step)](https://youtu.be/psdlvMCs7ho) — @3DwithMahd
+- 2026-07-01 [Parametric Baseball Uniform Metahuman clothing   MHPKG](https://youtu.be/vQQRom6p8Do) — CGTailor
+- 2026-06-21 [Blender Weight Transfer Tutorial: Attach Clothes to Animated Characters Fast!](https://youtu.be/UjanWRRKq0g) — Robo Sparrow
+- 2026-06-16 [How to use Meshy AI for Second Life 3d asset creation](https://youtu.be/-6-VosfJrDQ) — Nabi
+- 2026-06-09 [Generate a Full Set of Game Assets in One Chat with Meshy 3D Agent](https://youtu.be/00tiy745MAc) — MeshyAI
+- 2026-05-03 [Unreal Engine 5 MetaHuman AI Cloth Simulation / Seedance 2.0 and Kling 3.0 vs Marvelous De](https://youtu.be/mBBpc3WWWmg) — virtucci
+- 2026-04-23 [Meshy + Blender: How to Create 3D Characters in Dramatic Poses in MINUTES!](https://youtu.be/MUJp6wOqu6M) — MeshyAI
+- 2026-04-21 [Samurai Outfit for UE5（メタヒューマン向け衣装を自作）](https://youtu.be/CGwiVGgeZeg) — Hazama Lab
+- 2026-03-02 [Prison & Techwear Clothing Set for MetaHuman / Unreal Engine 5 Showcase](https://youtu.be/v5NSxZRGXE4) — ART_I_SHOC
+- 2026-03-02 [How to 3D Print Multi-Color Models with Meshy: Image ➡️ 3D ➡️ Multi-Color Prints](https://youtu.be/EZN8xb1xHzU) — MeshyAI
+- 2026-02-23 [Unreal Engine 5 MetaHuman x Generative AI / AI Cloth Simulation Test](https://youtu.be/SLg6QOpekTc) — virtucci
+- 2026-02-18 [Marvelous Designer Blocking, Sailor Trousers and Poet Shirt - Timelapse](https://youtu.be/eekh9D_DqOs) — Ed Porceli
+- 2026-02-16 [Aerin- Toddler Metahuman / FAB Marketplace - Unreal Engine](https://youtu.be/AuMoxNttJ3M) — Athian Games
+- 2026-02-09 [Metahuman Cloth Asset Creation Final Render   // Madara Uchiha Dress UE5 Metahuman Wardraw](https://youtu.be/ZEQVxdN_olU) — Art_Lab Studio
+- 2026-01-23 [Multi Image to 3D is Now Enhanced: Transform Your Multi-View Design into a 3D Model!](https://youtu.be/UAZW9zXLvfc) — MeshyAI
+- 2026-01-09 [✨ TRELLIS 2: AI-Powered Clothing Generator for DAZ3D & 3D Artists](https://youtu.be/ppZLJv50T-A) — dmorphius
+- 2026-01-03 [Chaos Cloth Test ue5.7](https://youtu.be/Umv-71C8Lj8) — RENDER2REEL
+- 2025-12-21 [Work! MetaHuman Short Film / OverCrowd, High Heels Rig and uDraper Cloth Sim in Unreal Eng](https://youtu.be/h0-Ye-nesFo) — virtucci
+- 2025-12-06 [Make Cloth in HOUDINI : Cloth preparation and Simulation with Vellum Drape](https://youtu.be/6hnrFWXBkp4) — AXIAL / AX-189
+- 2025-12-05 [Tripo AI + UE5 + Meta Tailor + Blender: The Step-by-step Tutorial for Generating Customize](https://youtu.be/AkypWbaYHxU) — Tripo AI
+- 2025-10-03 [Houdini 21 Metahuman rig import apply FBX animations](https://youtu.be/k2VKE-mPSuQ) — Rob Chapman
+- 2025-08-08 [Modeling Accessories in ZBrush and Texturing Clothes in Substance Painter (part 5)](https://youtu.be/v8Ni_TEgwNg) — June Chevalier
+- 2025-08-05 [Chaos Cloth Demystified: A Practical Guide for Artists / Unreal Fest Orlando 2025](https://youtu.be/IzmJnTnphBc) — Unreal Engine
+- 2025-08-03 [6편,메타테일러로 캐릭터 옷 입히기 5분 만에 끝! #metatailor](https://youtu.be/mRtAlab4iP0) — 청강융합콘텐츠스쿨 김도형 교수
+- 2025-07-25 [Style3D Studio V9.0 –  AI Garment / A Real Game Changer!](https://youtu.be/pNdNDnEeDL8) — Style3D
+- 2025-07-20 [Exploring Chaos Flesh & ML Deformer in Unreal Engine 5.6 / Muscle Simulation Workflow](https://youtu.be/2kZiVL_Ng8c) — Technical Artist
+- 2025-06-24 [【MetaHuman】如何只使用Unreal Engine(更有彈性的)建立MetaHuman 服裝](https://youtu.be/d2zRkiH-gy0) — Gamystery
+- 2025-04-30 [Create Character Clothing for Your MetaHuman Part 1 / GENERA STUDIO Tutorial](https://youtu.be/QoL07tsig2c) — GENERA LABS
+- 2025-03-24 [How to Use MODULAR MEN CLOTHING for Metahuman / Unreal Engine 5.5 Tutorial & Showcase](https://youtu.be/ML9XvkqBfu0) — Alexander Kurmanin
+- 2025-02-02 [How to Make a Realistic Cape in Blender – Cloth Simulation Tutorial](https://youtu.be/-6eWOmDOO5Q) — Blend Tweaks
+- 2024-10-21 [Cloth Curves Toolset in Houdini / Breakdown](https://youtu.be/ARobs3F28Hc) — Pepe Buendia
+- 2024-10-20 [Blender vs Unreal 5 Cloth Simulation Side by Side](https://youtu.be/P1-gTBnrJ88) — R-Byte Gaming Hub
+- 2024-07-19 [Motion-Matching with  ML Deformer and Cloth Sim UE5.4](https://youtu.be/REiCE8h9cyI) — CHANG ZHENG
+- 2024-05-30 [Unreal Engine 5.3 / Chaos Cloth](https://youtu.be/aLTsXArEOZA) — The8 Inc.
+- 2024-03-09 [Metahuman ML Deformation Muscles (Unreal engine 5.3)](https://youtu.be/jmHaUF5TuRU) — Elvis Morelli (Digital Visual Art)
+- 2024-01-10 [Step-by-step tutorial for AI modeling in the fashion industry / Tripo AI Tutorial](https://youtu.be/-iO2xkV9pxc) — Tripo AI
+- 2023-11-21 [Python Viewer States for Cloth Tools in Houdini: Marvelous Designer-Inspired Interface](https://youtu.be/fcPMQqirx0Q) — Mike Schone
+- 2023-11-15 [UNREAL ENGINE 5 - Chaos Flesh Meat Cube](https://youtu.be/3XSOZwfJTDc) — Evelyn Schwab
+- 2023-10-10 [日常的にしているMetaHumanでのLookDev的なこと 2](https://youtu.be/TaMJxRfKXuM) — Hidyboy
+- 2023-08-15 [Metahuman Animation Cloth Sim - Marvelous Designer](https://youtu.be/eJAPzQlnQq8) — Original 9 VP
+- 2023-07-06 [CC4 cloth from Marvelous designer 12 for all beginner](https://youtu.be/lM6dyuuMwz0) — HMOOB NPLOG CHANNEL
+- 2023-06-23 [The most complicated cloth simulation for a metahuman with Meta plug-in in Unreal Engine.](https://youtu.be/cuKNDEPOh1Q) — MetaRig
+- 2023-06-23 [【Tutorial】Houdini Character Cloth Vellum Simulation /C4D/Redshift/After Effects](https://youtu.be/_YpVYCvZatI) — BlueT
+- 2023-06-20 [Military Base Camp - Camouflage - Cloth Generator for UE5 / Digital Asset](https://youtu.be/TqgDkEo8UD4) — cgcircuitLLC
+- 2023-06-03 [3d max candy shop modeling](https://youtu.be/DGSdEvqfXEY) — Creative Career Academy
+- 2023-06-03 [Machine Learning [ML] Metahumans - Muscles - Unreal Engine 5](https://youtu.be/krFiPF7F5cI) — Stephen Ifeanyichukwu Mbah
+- 2022-10-16 [Metahuman test with face adjusted again.](https://youtu.be/Q01i4kVHETk) — h64g
+- 2022-09-20 [Vellum Rope - From Houdini to Unreal Engine 5](https://youtu.be/T2KNQSFnT_8) — Paolo Orabona 3D Artist
+- 2022-08-31 [How to rig clothes in Blender / Simplest way to rig Skirt / AniSculpt](https://youtu.be/4UTMy6O1mng) — AniSculpt
+- 2022-08-25 [MetaHuman To Maniqueen IK RIg With Mannequin](https://youtu.be/BYuQIFgaLfw) — Dev Penguin
+- 2022-08-22 [UE5でMetaHumanのフェイシャルを手動でやるとき便利な事](https://youtu.be/V_QTNfW86qg) — h64g
+- 2022-05-23 [Step-by-Step iClone to Marvelous Designer to Unreal Engine (FBX/Alembic)](https://youtu.be/B2hiPDUNzqY) — Melissa Conway
+- 2022-05-19 [Cloth simulation in blender 3 - Use Shrinkwrap modifier](https://youtu.be/2cfuEex2yDM) — Dexterite MIXON
+- 2022-04-15 [[SIGGRAPH 2022] DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact](https://youtu.be/WWmWuhJcPYY) — Yifei Li
+- 2022-04-08 [Houdini Vellum cloth to Unreal Geo cache workflow test.](https://youtu.be/L7q9dMIPwXY) — Chris Pow
+- 2022-03-13 [MetaHuman in Metaverse - Monster  Giant Feet /10 Inch High Heel Test Dancing, huh?](https://youtu.be/AAi1ux9p8Pc) — Big Fro News
+- 2022-02-10 [houdini vellum cloth](https://youtu.be/UVKybip_8Sg) — Naing Myo
+- 2021-10-05 [DeepDraper: Fast and Accurate 3D Garment Draping over a 3D Human Body, ICCVW, 2021](https://youtu.be/nkABDI1R320) — Lokender Tiwari
+- 2021-09-19 [Breakdance with real-time cloth simulation UE plugin](https://youtu.be/FRtaFr7f_Tw) — triMirrorTV
+- 2021-08-17 [Custom Clothing + Physics + MetaHuman + Mocap in UnrealEngine](https://youtu.be/h6cBLZO7wWc) — Aron Versteeg
+- 2021-05-16 [cloth simulation in marvelous](https://youtu.be/ac4y8BIJ6xU) — Abolfazl Hoseini
+- 2021-05-04 [Blender 3D Modeling - Dress Latex -1080p Stream quality](https://youtu.be/2bm3wVAlxUM) — AlexACroft
+- 2021-04-29 [Vellum Clothing Creation Seamless UVs Teaser Video](https://youtu.be/UxeSO9yur_A) — bubblepins
+- 2021-03-03 [Unreal Engine 4 Tutorial / Character Cloth & Cloth Physics (Works in UE5)](https://youtu.be/FD0mfXq93bU) — pinkpocketTV
+- 2021-02-04 [Unreal Engine 4 - Cloth Simulation](https://youtu.be/wh6MZoCRE48) — Jonas Dall
+- 2021-01-13 [Cloth Shading in Unreal Engine 4](https://youtu.be/tffdgG5mybU) — akram kasravi
+- 2020-11-26 [ACroft - Mesh Blender 3D Suit/pants Layered- SecondLife - Clothing](https://youtu.be/AYAykFSuwqM) — AlexACroft
+- 2020-10-11 [ACroft - Leaf Maid Outfit Part 3 body fitting/adjusting- Blender 3D Modeling - SecondLife ](https://youtu.be/BqXKr-AjB4A) — AlexACroft
+- 2020-09-21 [Pencil Skirt Folding Latex and so on for Character Creator](https://youtu.be/Iqo9aVMhiiI) — maxstudios eu
+- 2020-06-22 [Unreal Engine 4.25 Virtual Fitting Room with Groom Hair and Real-Time Cloth Simulation](https://youtu.be/j8cqKWs40Eg) — triMirrorTV
+- 2020-05-23 [Houdini Vellum Cloth Setup](https://youtu.be/F38QtWoWQ7k) — Gerardo Castellanos
+- 2020-01-28 [Space Suit in Marvelous Designer - 3D Game character modeling workflow #6](https://youtu.be/EVtWvUeVM2U) — Monkey Media
+- 2019-12-01 [Houdini Vellum draping](https://youtu.be/vsSNafcwNfY) — Affect Reflect (Affect Reflect)
+- 2018-05-15 [【Marvelous Designer】バーチャル (VR/3DCG) 衣装 制作 #4 [ワンピース ウォーキング]](https://youtu.be/xbncFsWT2XU) — KOJI TOYODA
+- 2017-11-15 [Textures, Colors and Stitches - 3D Draper](https://youtu.be/e0v9WtkPG84) — triMirrorTV
+- 2016-05-26 [Interactive Cloth Simulation](https://youtu.be/KBfxnayIlOY) — Jim Hugunin
+
+## searched (539)
+Full list: `~/GameClothing/research/metahuman-clothing/searched-videos.md`
